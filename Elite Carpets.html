@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Elite Carpets</title>
+<meta name="claude:search" content="Company website for Elite Carpets, a maker of handmade custom carpets based in Qatar since 2009, in English and Arabic. It opens on the company name, then flies into one letter, which breaks into streaming coloured yarn threads and becomes the site. Visitors read about New Zealand wool and bamboo silk, compose a carpet by size, pattern, fibre and colour from 1,400 swatches, and send an enquiry by WhatsApp or email. Restrained luxury look in espresso and porcelain with large serif lettering; a rug atelier landing page and carpet configurator.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Jost:wght@300;400;500&family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400&display=swap">
+<style>
+:root{color-scheme:light;--dark:#231813;--mid:#33251e;--paper:#f8f5f1;--ink:#231813;--soft:#65554b;--hair:#d8cdc2;--wine:#4d1626}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth}html.wait{overflow:hidden}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.7 Jost,'Century Gothic',sans-serif;overflow-x:clip}
+h1,h2,h3,legend,.name{font-family:'Bodoni Moda',Didot,'Bodoni MT',serif;font-weight:400;line-height:1.1;margin:0;letter-spacing:0;text-wrap:balance}
+h1{font-size:clamp(42px,5.3vw,84px)}h2{font-size:clamp(36px,4.6vw,68px)}h3{font-size:clamp(26px,2.4vw,34px)}
+p{margin:0;max-width:52ch;text-wrap:pretty}a{color:inherit}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.pad{padding-inline:max(5.5vw,20px)}.in{max-width:1320px;margin-inline:auto}
+.air{padding-block:clamp(72px,10vw,160px)}
+.link{display:inline-flex;align-items:center;min-height:48px;padding:0;background:none;border:0;color:inherit;font:400 17px/1.2 Jost,sans-serif;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:9px;cursor:pointer}
+.link:hover{text-decoration-thickness:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 34px;background:var(--paper);color:var(--ink);border:1px solid var(--paper);font:400 17px/1.2 Jost,sans-serif;text-decoration:none;cursor:pointer;transition:background .3s,color .3s}
+.btn:hover{background:transparent;color:var(--paper)}
+.ghost{background:none;color:var(--paper)}.ghost:hover{background:var(--paper);color:var(--ink)}
+.acts{display:flex;flex-wrap:wrap;gap:14px 34px;align-items:center}
+
+/* opening: the name, then through a letter */
+#intro{position:fixed;inset:0;width:100%;height:100%;z-index:50;display:block;cursor:pointer;animation:gone 0s 12s forwards}
+@keyframes gone{to{visibility:hidden}}
+#top{position:relative;background:var(--dark);color:var(--paper);min-height:100svh;display:flex;flex-direction:column;overflow:hidden;isolation:isolate}
+#lattice{position:absolute;inset:0;width:100%;height:100%;z-index:-1;-webkit-mask:linear-gradient(200deg,#000 10%,transparent 72%);mask:linear-gradient(200deg,#000 10%,transparent 72%)}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 32px;padding-block:22px}
+.name{font-size:28px;font-family:'Bodoni Moda',Didot,serif!important}.name a{text-decoration:none}nav .name{margin-inline-end:auto;padding-block:8px}
+nav>a,#lang{min-height:44px;display:inline-flex;align-items:center;font-size:16px;text-decoration:none}nav>a:hover,#lang:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:7px}
+#lang{background:none;border:0;color:inherit;cursor:pointer;padding:0;font-family:'IBM Plex Sans Arabic',Jost,sans-serif}
+.say{flex:1;display:grid;align-content:center;justify-items:start;gap:30px;padding-block:48px}
+.say h1{font-size:clamp(44px,7.6vw,122px);line-height:1.04;max-width:15ch}
+.say p{font-weight:300;font-size:20px;color:#eadfd5;max-width:44ch}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin:0;gap:0 clamp(20px,4vw,64px);padding-bottom:clamp(28px,5vh,56px)}
+.facts div{border-top:1px solid #6d574a;padding-top:18px;display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.facts dd{margin:0;font:400 clamp(30px,4vw,60px)/1.1 'Bodoni Moda',Didot,serif}.plus{font:300 .85em/1 Jost,sans-serif;margin-left:.06em}.facts dd[dir=ltr]{text-align:start}[dir=rtl] .facts dd[dir=ltr]{text-align:right}.facts dt{color:#eadfd5;font-weight:300}
+
+/* the house */
+.house{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(32px,7vw,120px);align-items:end}
+.house p{color:var(--soft);font-size:19px}
+
+/* fibres */
+.fib{display:grid;grid-template-columns:1fr 1fr}
+.fib article{display:grid;gap:22px;align-content:end;min-height:clamp(420px,46vw,680px);padding:clamp(40px,5.5vw,88px) max(5.5vw,20px)}
+.fib article:first-child{background:#e9dfd3}.fib article:last-child{background:var(--dark);color:var(--paper)}
+.fib p{font-size:19px}.fib article:last-child p{color:#eadfd5;font-weight:300}
+
+/* composing */
+.head{display:grid;grid-template-columns:1.5fr 1fr;gap:20px clamp(32px,7vw,120px);align-items:end;margin-bottom:clamp(40px,5vw,72px)}.head p{color:var(--soft)}
+.lab{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(32px,5vw,88px);align-items:start}
+.view{position:sticky;overflow:hidden;top:0;background:var(--dark);color:#eadfd5;padding:clamp(28px,3.4vw,52px) 24px 20px;display:grid;gap:22px;justify-items:center;z-index:1}
+.box{height:min(70vh,620px);width:100%;display:grid;place-items:center}
+#rug{display:block;box-shadow:0 26px 50px #0c0604}
+.view output{font-size:16px;font-weight:300;text-align:center}
+.ctl{display:grid;gap:44px}
+fieldset{border:0;border-top:1px solid var(--hair);margin:0;padding:0}
+legend{float:inline-start;width:100%;font-size:26px;padding:20px 0 16px}legend+*{clear:both}
+.row{display:flex;flex-wrap:wrap;gap:4px 26px}
+.pick{min-height:46px;padding:6px 0;background:none;border:0;border-bottom:1px solid transparent;color:var(--soft);font:400 16px/1.3 Jost,sans-serif;cursor:pointer}
+.pick:hover{color:var(--ink)}.pick[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.des{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.des .pick{padding:0 0 8px;display:grid;gap:10px}.des canvas{width:100%;display:block}
+.yarn{display:flex;align-items:center;gap:10px}.yarn i{width:22px;height:22px;border-radius:50%;box-shadow:0 0 0 1px #bfb0a2}
+#wall{display:block;width:100%;margin-top:18px;cursor:crosshair;touch-action:pan-y}
+.note{font-size:15px;line-height:1.55;color:var(--soft);margin-top:14px}
+label{display:grid;gap:2px;font-size:16px}
+input,textarea{font:400 19px/1.4 Jost,sans-serif;min-height:48px;padding:8px 0;border:0;border-bottom:1px solid currentColor;border-radius:0;background:none;color:inherit;width:100%}
+input:focus-visible,textarea:focus-visible{outline:0;box-shadow:0 2px 0 currentColor}
+.dims{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-bottom:16px}
+
+/* commission */
+#order{background:var(--wine);color:var(--paper)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(48px,8vw,140px);align-items:start}
+ol{margin:clamp(36px,4vw,60px) 0 0;padding:0;list-style:none}li{padding:22px 0;border-top:1px solid #8a5563;display:grid;gap:6px}li p{color:#f0dfe0;font-weight:300}
+#ask{display:grid;gap:28px}#ask textarea{resize:vertical}::placeholder{color:#d5b5bb;opacity:1}
+#sum{white-space:pre-line;font-weight:300;color:#f0dfe0;max-width:none;overflow-wrap:anywhere}
+footer{background:var(--dark);color:var(--paper);padding-block:clamp(48px,6vw,84px)}
+footer .in{display:grid;grid-template-columns:1.3fr 1fr 1.1fr;gap:36px clamp(28px,5vw,80px)}footer .in>div{display:grid;gap:10px;align-content:start;justify-items:start}footer .name{font-size:34px}.arn{font-size:30px;line-height:1.4}footer p{color:#eadfd5;font-weight:300}footer h3{font-size:24px;margin-bottom:4px}.mail a,footer a{overflow-wrap:anywhere;text-underline-offset:5px;text-decoration-thickness:1px}
+
+@media(max-width:760px){
+ nav{padding-block:14px 0;gap:0 22px}nav .name{flex:1 0 calc(100% - 96px)}#lang{order:0}nav>a{order:1}
+ .say{padding-block:36px;gap:22px}.say p{font-size:18px}
+ .facts{gap:0 16px}.facts dt{font-size:15px;line-height:1.4}.facts dd{font-size:clamp(25px,7.4vw,34px)}
+ .house,.fib,footer .in,.head,.two,.lab{grid-template-columns:minmax(0,1fr)}
+ .fib article{min-height:340px}
+ .view{padding:16px 12px 10px;gap:8px;margin-inline:calc(-1*max(5.5vw,20px))}.box{height:32svh}
+}
+@media(max-width:440px){.des{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Arabic */
+.name:lang(ar){font-family:Amiri,'Traditional Arabic',serif!important}[dir=rtl] nav .name{font-size:30px;line-height:1.3}
+[dir=rtl] nav .name{margin:0 0 0 auto;text-align:right}
+[dir=rtl] body{font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif;line-height:1.85}
+[dir=rtl] :is(h1,h2,h3,legend){font-family:Amiri,'Traditional Arabic',serif;line-height:1.4}
+[dir=rtl] .say h1{line-height:1.3;max-width:14ch;font-size:clamp(42px,7vw,112px)}
+[dir=rtl] :is(.btn,.link,.pick,input,textarea,nav>a){font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif}
+[dir=rtl] #lang{font-family:Jost,sans-serif}
+</style>
+<noscript><style>#intro{display:none}</style></noscript>
+</head>
+<body>
+<canvas id="intro" aria-hidden="true"></canvas>
+<header id="top" class="pad">
+ <svg id="lattice" aria-hidden="true"><defs><pattern id="star" width="150" height="150" patternUnits="userSpaceOnUse"><g fill="none" stroke="#6b5142" stroke-width="1"><rect x="37" y="37" width="76" height="76"/><rect x="37" y="37" width="76" height="76" transform="rotate(45 75 75)"/><path d="M75 21V0M75 129v21M21 75H0M129 75h21M37 37 0 0M113 37l37-37M37 113 0 150M113 113l37 37"/><circle cx="75" cy="75" r="20"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#star)"/></svg>
+ <nav aria-label="Main"><span class="name"><a href="#top" data-t="nm">Elite Carpets</a></span><a href="#fibres" data-t="n1">Fibres</a><a href="#design" data-t="n2">Compose</a><a href="#order" data-t="n3">Commission</a><button id="lang" type="button" lang="ar">العربية</button></nav>
+ <div class="say">
+  <h1 data-t="h">Thread by thread, sewn to please your dreams</h1>
+  <p data-t="hp">Elite Carpets is based in Qatar. Every piece is handmade to your precise size and your own design.</p>
+  <div class="acts"><a class="btn" href="#order" data-t="b1">Commission a carpet</a><a class="link" href="#design" data-t="b2">Compose your own</a></div>
+ </div>
+ <dl class="facts"><div><dt data-t="f1">the year we began</dt><dd>2009</dd></div><div><dt data-t="f2">carpets worked on</dt><dd dir="ltr" class="n">10,000<span class="plus">+</span></dd></div><div><dt data-t="f3">colours to choose from</dt><dd>1,400</dd></div></dl>
+</header>
+
+<main>
+<section class="pad air"><div class="in house">
+ <h2 data-t="a1">Nothing is taken from a shelf. Your carpet begins with your space.</h2>
+ <p data-t="a2">Its measurements, its light, the pattern you have in mind. We work from those, by hand, for floors, stairs, curves and landings alike.</p>
+</div></section>
+
+<section id="fibres" class="fib" aria-label="Fibres">
+ <article><h2 data-t="w1">New Zealand wool</h2><p data-t="w2">High grade, dense and softly matte. Its pale natural fibre takes colour cleanly and springs back underfoot, for majlis, living spaces and stairs.</p></article>
+ <article><h2 data-t="s1">Bamboo silk</h2><p data-t="s2">Cool, fluid and lustrous. It holds the light, so the carpet deepens and brightens as you cross the space. Best in quieter spaces, kept dry.</p></article>
+</section>
+
+<section id="design" class="pad air"><div class="in">
+ <div class="head"><h2 data-t="c1">Compose your carpet</h2><p data-t="c2">Try a first idea here. The carpet is redrawn in its true proportions, and your choices carry into your commission.</p></div>
+ <div class="lab">
+  <div class="view"><div class="box"><canvas id="rug" role="img" aria-label="Preview of your carpet"></canvas></div><output id="cap"></output></div>
+  <div class="ctl">
+   <fieldset><legend data-t="l1">Design</legend><div class="des" id="des"></div><p class="note" data-t="c3">Four starting points. Your own drawing or pattern can be made too.</p></fieldset>
+   <fieldset><legend data-t="l2">Colour</legend><div class="row" id="slots"></div>
+    <canvas id="wall" tabindex="0" role="slider" aria-label="Colour wall, use arrow keys to move" aria-valuemin="1" aria-valuemax="1400"></canvas>
+    <p class="note" data-t="c4">Choose a part of the carpet, then a colour. The wall is an on-screen impression; final yarns are chosen from the real collection.</p></fieldset>
+   <fieldset><legend data-t="l3">Size</legend><div class="dims"><label><span data-t="i1">Width in cm</span><input id="w" type="number" inputmode="decimal" min="40" max="1500" step="0.5"></label><label><span data-t="i2">Length in cm</span><input id="l" type="number" inputmode="decimal" min="40" max="1500" step="0.5"></label></div><div class="row" id="sizes"></div></fieldset>
+   <fieldset><legend data-t="l4">Fibre</legend><div class="row" id="fibre"></div></fieldset>
+  </div>
+ </div>
+</div></section>
+
+<section id="order" class="pad air"><div class="in two">
+ <div><h2 data-t="o1">Commission a carpet</h2>
+  <ol><li><h3 data-t="o2">Measure</h3><p data-t="o3">Give the finished width and length. We make to that size, not to the nearest standard one.</p></li>
+  <li><h3 data-t="o4">Choose</h3><p data-t="o5">Settle the design, the fibre and the colours.</p></li>
+  <li><h3 data-t="o6">Made by hand</h3><p data-t="o7">Your carpet is made for your order alone.</p></li></ol></div>
+ <form id="ask"><label><span data-t="i3">Your name</span><input id="nm" autocomplete="name"></label>
+  <label><span data-t="i4">About the space</span><textarea id="nt" rows="3" placeholder="A pattern you have in mind, a date"></textarea></label>
+  <p id="sum"></p><div class="acts"><a class="btn" id="wa" data-t="b4" hidden>Send on WhatsApp</a><a class="btn ghost" id="em" data-t="b5">Send by email</a><button class="link" data-t="b3">Copy enquiry</button></div><p id="msg" role="status"></p><p class="mail"><span data-t="em1">Or reach us directly</span><br><a dir="ltr" href="tel:+97451079977">+974 5107 9977</a><br><a dir="ltr" href="mailto:ws.elshamy@elitecarpetqatar.com">ws.elshamy@elitecarpetqatar.com</a></p></form>
+</div></section>
+</main>
+<footer class="pad"><div class="in">
+ <div><span class="name" lang="en" dir="ltr">Elite Carpets</span><span class="name arn" lang="ar" dir="rtl">اليت للسجاد</span><p data-t="ft">Handmade in wool and bamboo silk. Based in Qatar since 2009.</p></div>
+ <div><h3 data-t="v1">Visit us</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=Jarir+Bookstore+Salwa+Road+Doha+Qatar" data-t="v2">Salwa Road, Ramada signal, next to Jarir Bookstore</a></div>
+ <div><h3 data-t="v3">Contact</h3><a dir="ltr" href="tel:+97451079977">+974 5107 9977</a><a dir="ltr" href="mailto:ws.elshamy@elitecarpetqatar.com">ws.elshamy@elitecarpetqatar.com</a><span><span data-t="v4">Instagram</span> <a dir="ltr" href="https://www.instagram.com/elite_carpet_qatar">@elite_carpet_qatar</a></span></div>
+</div></footer>
+
+<script>
+{
+/* ---- Company settings: fill these in ---- */
+const WHATSAPP='97451079977';
+const EMAIL='ws.elshamy@elitecarpetqatar.com';
+
+const $=i=>document.getElementById(i),TAU=Math.PI*2,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const rnd=s=>()=>((s=Math.imul(s^s>>>15,s|1),s^=s+Math.imul(s^s>>>7,s|61),(s^s>>>14)>>>0)/4294967296);
+const hash=(x,y)=>{let n=Math.imul(x,374761393)+Math.imul(y,668265263);n=Math.imul(n^n>>>13,1274126177);return((n^n>>>16)>>>0)/4294967296};
+
+/* ---- carpet drawing: c = [field, pattern, border, detail] ---- */
+function lobe(g,x,y,rx,ry,n,d,col){g.beginPath();for(let i=0;i<=240;i++){const a=i/240*TAU,r=1-d+d*Math.abs(Math.cos(a*n/2));g.lineTo(x+Math.cos(a)*rx*r,y+Math.sin(a)*ry*r)}g.fillStyle=col;g.fill()}
+function flower(g,x,y,r,n,a,b,m){g.fillStyle=a;for(let i=0;i<n;i++){g.save();g.translate(x,y);g.rotate(i/n*TAU);g.beginPath();g.ellipse(0,-r*.6,r*.27,r*.42,0,0,TAU);g.fill();g.restore()}
+ g.fillStyle=b;g.beginPath();g.arc(x,y,r*.4,0,TAU);g.fill();g.fillStyle=m;g.beginPath();g.arc(x,y,r*.18,0,TAU);g.fill()}
+function leaf(g,x,y,r,t,col){g.save();g.translate(x,y);g.rotate(t);g.fillStyle=col;g.beginPath();g.moveTo(0,0);g.quadraticCurveTo(r*.45,-r*.5,0,-r);g.quadraticCurveTo(-r*.45,-r*.5,0,0);g.fill();g.restore()}
+function dia(g,x,y,a,b,col){g.fillStyle=col;g.beginPath();g.moveTo(x,y-b);g.lineTo(x+a,y);g.lineTo(x,y+b);g.lineTo(x-a,y);g.fill()}
+function frame(g,w,h,u,c){const[F,P,B,D]=c,R=(k,col)=>{g.fillStyle=col;g.fillRect(k*u,k*u,w-2*k*u,h-2*k*u)};
+ R(0,P);R(1.4,D);R(2,B);R(13,D);R(13.7,P);R(16,D);R(16.6,F);
+ const m=7.5*u,line=(x0,y0,dx,dy,len,t)=>{const n=Math.max(2,Math.round(len/(11*u)));for(let i=0;i<n;i++){const s=(i+.5)*len/n,x=x0+dx*s,y=y0+dy*s,k=len/n/2;
+   if(i){const q=i*len/n;leaf(g,x0+dx*q,y0+dy*q,3.6*u,t,D);leaf(g,x0+dx*q,y0+dy*q,3.6*u,t+Math.PI,D)}
+   if(i%2)flower(g,x,y,3.5*u,6,F,P,D);else{flower(g,x,y,4.6*u,8,P,F,D);for(const e of[-1,1])for(const o of[-1,1])leaf(g,x+dx*e*3*u+dy*o*2.6*u,y+dy*e*3*u+dx*o*2.6*u,2.6*u,Math.atan2(dy*e+dx*o,dx*e+dy*o)+Math.PI/2,F)}}
+  const z=Math.round(len/(2.2*u));for(let i=0;i<z;i++){const s=(i+.5)*len/z;dia(g,x0+dx*s-dy*0+(dy?(x0<w/2?1:-1)*7.35*u:0),y0+dy*s+(dx?(y0<h/2?1:-1)*7.35*u:0),.62*u,.62*u,F)}};
+ line(13*u,m,1,0,w-26*u,0);line(13*u,h-m,1,0,w-26*u,0);line(m,13*u,0,1,h-26*u,Math.PI/2);line(w-m,13*u,0,1,h-26*u,Math.PI/2);
+ for(const x of[m,w-m])for(const y of[m,h-m])flower(g,x,y,5*u,12,D,P,F)}
+const DRAW={
+ Medallion(g,w,h,u,c){const[F,P,B,D]=c;frame(g,w,h,u,c);const i=16.6*u,W=w-2*i,H=h-2*i;g.save();g.beginPath();g.rect(i,i,W,H);g.clip();
+  const nx=Math.max(3,Math.round(W/(9.5*u))|1),ny=Math.max(3,Math.round(H/(9.5*u))|1),sx=W/nx,sy=H/ny;
+  for(let a=0;a<nx;a++)for(let b=0;b<ny;b++){const x=i+(a+.5)*sx,y=i+(b+.5)*sy,o=(a+b)%2;g.strokeStyle=B;g.lineWidth=.45*u;g.beginPath();g.arc(x+(o?sx/2:-sx/2),y,sx/2,o?Math.PI:0,o?TAU:Math.PI);g.stroke();
+   if(o)flower(g,x,y,3*u,6,P,D,B);else{for(let k=0;k<4;k++)leaf(g,x,y,2.9*u,k*TAU/4+.78,k%2?B:P);g.fillStyle=D;g.beginPath();g.arc(x,y,.9*u,0,TAU);g.fill()}}
+  const m=Math.min(W,H),rx=Math.min(W*.4,m*.52),ry=Math.min(H*.4,m*.62);
+  const med=(x,y,s)=>{lobe(g,x,y,rx*s*1.05,ry*s*1.05,16,.13,D);lobe(g,x,y,rx*s,ry*s,16,.13,B);
+   for(let k=0;k<16;k++){const a=k/16*TAU;flower(g,x+Math.cos(a)*rx*s*.76,y+Math.sin(a)*ry*s*.76,3*u*s+.6*u,6,k%2?F:P,D,B)}
+   lobe(g,x,y,rx*s*.62,ry*s*.62,12,.15,D);lobe(g,x,y,rx*s*.58,ry*s*.58,12,.15,P);for(let k=0;k<12;k++){const a=k/12*TAU;leaf(g,x+Math.cos(a)*rx*s*.3,y+Math.sin(a)*ry*s*.3,rx*s*.2,Math.atan2(Math.sin(a)*ry,Math.cos(a)*rx)+Math.PI/2,k%2?F:D)}
+   lobe(g,x,y,rx*s*.29,ry*s*.29,8,.18,F);flower(g,x,y,rx*s*.24,12,B,P,D)};
+  for(const x of[i,i+W])for(const y of[i,i+H])med(x,y,.66);
+  const X=w/2,Y=h/2;for(const e of[-1,1]){const t=H>=W;const px=t?X:X+e*(rx+5*u),py=t?Y+e*(ry+5*u):Y;lobe(g,px,py,6.4*u,6.4*u,8,.2,D);lobe(g,px,py,5.6*u,5.6*u,8,.2,P);flower(g,px,py,3.8*u,8,F,D,B)}
+  med(X,Y,1);g.restore()},
+ Sadu(g,w,h,u,c){const[F,P,B,D]=c;g.fillStyle=F;g.fillRect(0,0,w,h);
+  const set=[[5,'s',B],[2,'s',D],[13,'t',P,F],[2,'s',D],[7,'c',B,F],[20,'d',F,P],[7,'c',B,F],[2,'s',D],[13,'t',P,F],[2,'s',D],[9,'z',B,D]];
+  const tot=set.reduce((a,b)=>a+b[0],0),rep=Math.max(1,Math.round((h/u-5)/tot)),k=h/(tot*rep+5);let y=0;
+  const run=(n,f)=>{for(let i=0;i<n;i++)f((i+.5)*w/n,w/n)};
+  for(let r=0;r<=rep;r++)for(const[q,t,a,b]of r<rep?set:[set[0]]){const H=q*k;g.fillStyle=a;g.fillRect(0,y,w,H+1);const n=z=>Math.max(3,Math.round(w/(z*u)));
+   if(t=='t')run(n(9),(x,s)=>{g.fillStyle=b;g.beginPath();g.moveTo(x-s/2,y+H*.94);g.lineTo(x,y+H*.08);g.lineTo(x+s/2,y+H*.94);g.fill();g.fillStyle=B;g.beginPath();g.moveTo(x-s*.27,y+H*.94);g.lineTo(x,y+H*.46);g.lineTo(x+s*.27,y+H*.94);g.fill()});
+   if(t=='d')run(n(17),(x,s)=>{const m=y+H/2;dia(g,x,m,s*.5,H*.46,b);dia(g,x,m,s*.38,H*.35,D);dia(g,x,m,s*.29,H*.27,B);dia(g,x,m,s*.14,H*.13,F);for(const e of[-1,1]){dia(g,x+s/2,m+e*H*.33,s*.11,H*.1,B)}});
+   if(t=='c')run(n(4.5),(x,s)=>{g.fillStyle=b;g.fillRect(x-s/2,y+H*.16,s/2,H*.34);g.fillRect(x,y+H*.5,s/2,H*.34)});
+   if(t=='z')run(n(8),(x,s)=>{g.strokeStyle=b;g.lineWidth=H*.2;g.lineJoin='miter';g.beginPath();g.moveTo(x-s/2,y+H*.8);g.lineTo(x,y+H*.25);g.lineTo(x+s/2,y+H*.8);g.stroke()});
+   y+=H}
+  g.fillStyle=B;g.fillRect(0,0,2.5*u,h);g.fillRect(w-2.5*u,0,2.5*u,h)},
+ Trellis(g,w,h,u,c){const[F,P,B,D]=c;g.fillStyle=B;g.fillRect(0,0,w,h);const i=6*u;g.fillStyle=D;g.fillRect(i-u,i-u,w-2*i+2*u,h-2*i+2*u);g.fillStyle=F;g.fillRect(i,i,w-2*i,h-2*i);g.save();g.beginPath();g.rect(i,i,w-2*i,h-2*i);g.clip();
+  const W=w-2*i,H=h-2*i,n=Math.max(2,Math.round(W/(22*u))),s=W/n,m=Math.max(2,Math.round(H/(s*1.3))),t=H/m;
+  for(let a=0;a<=n*2;a++)for(let b=0;b<=m*2;b++)if((a+b)%2==0){const x=i+a*s/2,y=i+b*t/2,o=k=>{g.beginPath();g.moveTo(x,y-t/2*k);g.bezierCurveTo(x+s*.1*k,y-t*.25*k,x+s*.5*k,y-t*.26*k,x+s/2*k,y);g.bezierCurveTo(x+s*.5*k,y+t*.26*k,x+s*.1*k,y+t*.25*k,x,y+t/2*k);g.bezierCurveTo(x-s*.1*k,y+t*.25*k,x-s*.5*k,y+t*.26*k,x-s/2*k,y);g.bezierCurveTo(x-s*.5*k,y-t*.26*k,x-s*.1*k,y-t*.25*k,x,y-t/2*k)};
+   o(1);g.strokeStyle=P;g.lineWidth=2.6*u;g.stroke();o(.74);g.strokeStyle=D;g.lineWidth=.7*u;g.stroke();flower(g,x,y,s*.2,8,b%2?B:P,D,F)}
+  g.restore()},
+ Dunes(g,w,h,u,c){const[F,P,B,D]=c;g.fillStyle=F;g.fillRect(0,0,w,h);const n=13,cols=[P,F,D,F,B,F,P,D,F,B,P,F,B];
+  for(let i=0;i<n;i++){const b=h*(.06+i/n*.98);const y=x=>b+Math.sin(x/w*3.6+i*.5)*h*.055+Math.sin(x/w*7.2-i*.8)*h*.022;g.fillStyle=cols[i];g.beginPath();g.moveTo(0,h);for(let x=0;x<=w+4;x+=4)g.lineTo(x,y(x));g.lineTo(w,h);g.fill();
+   g.lineWidth=.5*u;g.strokeStyle=i%2?D:F;for(let k=1;k<4;k++){g.beginPath();for(let x=0;x<=w+4;x+=4)g.lineTo(x,y(x)+k*(1.1+k*.35)*u*(1.2+Math.sin(x/w*5+i)));g.stroke()}}}};
+
+function weave(cv,w,h,name,c,silk,knot){cv.width=w=Math.max(8,w|0);cv.height=h=Math.max(8,h|0);const g=cv.getContext('2d',{willReadFrequently:true});DRAW[name](g,w,h,Math.min(w,h)/100,c);
+ if(knot){const im=g.getImageData(0,0,w,h),d=im.data;for(let y=0;y<h;y++){const ky=y/knot|0,band=(hash(ky>>2,7)-.5)*.05,fy=y%knot/knot;for(let x=0;x<w;x++){const kx=x/knot|0,q=(y*w+x)*4;let m=1+band+(hash(kx,ky)-.5)*(silk?.1:.17)+(fy<.34?-.09:.05)+(x%knot<1?-.05:.02);if(silk)m*=1+.24*Math.sin((x/w*1.4+y/h)*4.2+hash(kx,3)*.35);d[q]*=m;d[q+1]*=m;d[q+2]*=m;if(silk){const e=Math.max(0,m-1)*46;d[q]+=e;d[q+1]+=e;d[q+2]+=e}}}g.putImageData(im,0,0)}}
+
+/* ---- opening: the name on screen, then the camera flies into the l of Elite, which splits into threads of yarn and clears onto the site ---- */
+const NAME='Elite Carpets',DOOR=1; // DOOR: index of the letter to pass through
+{const c=$('intro'),root=document.documentElement;let done=still||location.hash.length>1,raf=0;
+ const end=()=>{done=true;cancelAnimationFrame(raf);c.remove();root.classList.remove('wait')};
+ if(done)end();else{root.classList.add('wait');
+ const g=c.getContext('2d'),F=z=>`400 ${z}px "Bodoni Moda",Didot,serif`;let k,W,H,z,wide,sx,sw,sy,lx,t0=0,skip=0;
+ const lay=()=>{k=Math.min(devicePixelRatio,2);W=innerWidth;H=innerHeight;c.width=W*k;c.height=H*k;
+  // find the thick upright of the letter by scanning one row of pixels
+  const m=document.createElement('canvas'),q=m.getContext('2d',{willReadFrequently:true});q.font=F(400);const x0=q.measureText(NAME.slice(0,DOOR)).width,x1=q.measureText(NAME.slice(0,DOOR+1)).width,full=q.measureText(NAME).width;
+  m.width=Math.ceil(x1+40);m.height=500;q.font=F(400);q.fillText(NAME[DOOR],x0,400);const d=q.getImageData(0,260,m.width,1).data;let a=-1,b=-1;for(let x=0;x<m.width;x++)if(d[x*4+3]>200){if(a<0)a=x;b=x}
+  if(a<0){a=x0+5;b=x0+20}z=Math.min(W*.86/(full/400),H*.42);wide=full/400*z;sx=(a+b+1)/800;sw=(b-a+1)/400;sy=-.35;lx=x0/400};
+ // threads: u place across the letter, d depth, w thickness, c colour, f flicker phase
+ const YC=['#b3324f','#e09a3c','#f0d27a','#7f9db8','#f3e7d6','#d9758a','#4f8a72','#8c2340','#f3e7d6','#c9803a'],q0=rnd(21),TH=[];for(let i=0;i<190;i++)TH.push({u:(i+q0())/190-.5,d:.55+q0()*q0()*1.9,w:.5+q0()*1.5,c:YC[q0()*YC.length|0],f:q0()*TAU});TH.sort((a,b)=>a.d-b.d);
+ const ramp=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
+ const paint=(e,ms)=>{const s1=W*1.7/(sw*z),s=Math.pow(s1,e)*(1+.05*Math.min(1,ms/HOLD)),X=sx*z,Y=sy*z,bx=(W-wide)/2+X,by=H/2+z*.3+Y,v=ramp(0,.6,e),px=bx+(W/2-bx)*v,py=by+(H/2-by)*v;
+  g.setTransform(k,0,0,k,0,0);g.globalCompositeOperation='source-over';g.clearRect(0,0,W,H);
+  g.globalAlpha=1-ramp(.76,.97,e);g.fillStyle='#0d0706';g.fillRect(0,0,W,H);
+  const put=(t,x,a)=>{if(a<=0)return;g.setTransform(k*s,0,0,k*s,k*px,k*py);g.globalAlpha=a;g.fillStyle='#f3e7d6';g.font=F(z);g.fillText(t,x-X,-Y);g.setTransform(k,0,0,k,0,0)};
+  const show=ramp(0,500,ms);put(NAME,0,show*(1-ramp(.1,.42,e)));put(NAME[DOOR],lx*z,show*(1-ramp(.2,.46,e)));
+  const on=ramp(.1,.34,e)*(1-ramp(.84,1,e));if(on>0){const S=sw*z*s,top=Math.max(-20,py-.4*z*s),bot=Math.min(H+20,py+.35*z*s),deep=ramp(.3,.9,e);
+   for(const t of TH){const x=px+t.u*S*(1+(t.d-1)*deep),w=Math.max(.7,S/190*t.w*(1-.72*deep)*(1+(t.d-1)*deep));if(x<-w*4||x>W+w*4)continue;const b=on*(.62+.38*Math.sin(ms*.006*t.d+t.f)),l=(bot-top)*(1-.35*deep*(.5+.5*Math.sin(t.f*3))),y=top+(bot-top-l)*(.5+.5*Math.sin(t.f*5+ms*.0016));
+    g.fillStyle=t.c;g.globalAlpha=b*.12*deep;g.fillRect(x-w*2.4,y,w*4.8,l);g.globalAlpha=b*(.95-.6*deep);g.fillRect(x-w,y,w*2,l);g.globalAlpha=b*.9;g.fillRect(x-w*.42,y,w*.84,l);
+    g.fillStyle='#fff';g.globalAlpha=b*.3*deep;g.fillRect(x-w*.1,y,w*.2,l)}}
+  g.globalAlpha=1;g.globalCompositeOperation='source-over'};
+ const HOLD=1500,GO=4000,tick=t=>{if(done)return;t0=t0||t;const q=Math.min(1,Math.max(0,(t-t0+skip-HOLD)/GO)),e=q<.5?2*q*q:1-Math.pow(-2*q+2,2)/2;if(W!=innerWidth||H!=innerHeight)lay();paint(e,t-t0+skip);if(q<1)raf=requestAnimationFrame(tick);else end()};
+ c.onclick=()=>{if(!skip)skip=HOLD};
+ g.fillStyle='#0d0706';g.fillRect(0,0,c.width,c.height);
+ Promise.race([document.fonts.load(F(100),NAME),new Promise(f=>setTimeout(f,2500))]).catch(()=>{}).then(()=>{try{lay();raf=requestAnimationFrame(tick)}catch(e){end()}})}}
+
+/* ---- Arabic ---- */
+const AR={nm:'اليت للسجاد',v1:'زورونا',v2:'طريق سلوى، إشارة رمادا، بجوار مكتبة جرير',v3:'تواصل معنا',v4:'إنستغرام',n1:'الخامات',n2:'صمّم',n3:'اطلب',h:'خيطًا بخيط، نحيكها لترضي أحلامك',hp:'مقرّنا قطر. كل قطعة تُصنع يدويًا بمقاسك الدقيق وبالتصميم الذي تختاره.',b1:'اطلب سجادتك',b2:'صمّمها بنفسك',f1:'عام انطلاقتنا',f2:'سجادة عملنا عليها',f3:'لون للاختيار',
+a1:'لا شيء جاهز على الرف. سجادتك تبدأ من مساحتك.',a2:'من مقاساتها وضوئها والنقشة التي في بالك. ننطلق منها ونعمل يدويًا، للأرضيات والسلالم والمنحنيات على حد سواء.',
+w1:'صوف نيوزيلندي',w2:'صوف عالي الجودة، كثيف وناعم بلمسة مطفأة. لونه الطبيعي الفاتح يتشرّب الصبغة بنقاء، ويستعيد شكله تحت القدم. يناسب المجالس ومساحات المعيشة والسلالم.',s1:'حرير البامبو',s2:'بارد الملمس، انسيابي ولامع. يلتقط الضوء فتتبدّل درجات السجادة وأنت تعبر المساحة. الأنسب للمساحات الهادئة، مع إبقائه جافًا.',
+c1:'صمّم سجادتك',c2:'جرّب فكرتك الأولى هنا. تُرسم السجادة بنِسبها الحقيقية، وتنتقل اختياراتك إلى طلبك.',l1:'التصميم',l2:'اللون',l3:'المقاس',l4:'الخامة',c3:'أربع نقاط للبداية. ويمكننا أيضًا تنفيذ رسمك أو نقشتك الخاصة.',c4:'اختر جزءًا من السجادة ثم لونًا. الألوان على الشاشة تقريبية، ويتم اختيار الخيوط النهائية من المجموعة الفعلية.',
+i1:'العرض بالسنتيمتر',i2:'الطول بالسنتيمتر',i3:'الاسم',i4:'عن المساحة',o1:'اطلب سجادتك',o2:'القياس',o3:'أعطنا العرض والطول النهائيين. نصنع بهذا المقاس تمامًا، لا بأقرب مقاس جاهز.',o4:'الاختيار',o5:'حدّد التصميم والخامة والألوان.',o6:'صناعة يدوية',o7:'تُصنع سجادتك لطلبك وحدك.',b3:'انسخ الطلب',b4:'أرسل عبر واتساب',b5:'أرسل بالبريد الإلكتروني',em1:'أو تواصل معنا مباشرة',ft:'صناعة يدوية من الصوف وحرير البامبو. في قطر منذ 2009.'};
+const EN={};document.querySelectorAll('[data-t]').forEach(e=>EN[e.dataset.t]=e.textContent);
+const iso=x=>'\u2066'+x+'\u2069',tr=(e,a)=>lang=='ar'?a:e;
+let lang='en';try{if(localStorage.getItem('lang')=='ar')lang='ar'}catch(e){}
+function speak(){const h=document.documentElement;h.lang=lang;h.dir=tr('ltr','rtl');const D=tr(EN,AR);document.querySelectorAll('[data-t]').forEach(e=>e.textContent=D[e.dataset.t]);
+ $('lang').textContent=tr('العربية','English');$('lang').lang=tr('ar','en');$('nt').placeholder=tr('A pattern you have in mind, a date','نقشة في بالك، أو موعد يناسبك');$('msg').textContent=''}
+
+/* ---- studio ---- */
+const L={en:{P:['Field','Pattern','Border','Detail'],Z:['Runner','Bedside','Living space','Majlis'],F:['New Zealand wool','Bamboo silk'],D:{Medallion:'Medallion',Sadu:'Sadu',Trellis:'Trellis',Dunes:'Dunes'}},ar:{P:['الأرضية','النقشة','الإطار','التفاصيل'],Z:['ممر','جانب السرير','مساحة المعيشة','مجلس'],F:['صوف نيوزيلندي','حرير البامبو'],D:{Medallion:'ميدالية',Sadu:'سدو',Trellis:'شبكة',Dunes:'كثبان'}}},SIZES=[['',80,300],['',120,180],['',200,300],['',400,600]];
+let S={d:'Medallion',c:['#e8dfd1','#a8937a','#4b352b','#c9b596'],k:0,at:[0,0,0,0],w:200,l:300,f:0,nm:'',nt:''};
+const hex=(h,s,l)=>{const a=s*Math.min(l,1-l),f=n=>{const k=(n+h/30)%12;return Math.round(255*(l-a*Math.max(-1,Math.min(k-3,9-k,1)))).toString(16).padStart(2,'0')};return'#'+f(0)+f(8)+f(4)};
+const YARN=[];for(let r=0;r<28;r++)for(let c=0;c<50;c++){const l=.95-r/27*.86;YARN.push(c<6?hex([30,38,20,210,345,150][c],[.03,.22,.14,.09,.1,.08][c],l):hex((c-6)/44*360,(r%2?.5:.25)*(.72+.28*Math.sin(r/27*Math.PI)),l))}
+function wall(){const c=$('wall'),k=Math.min(devicePixelRatio,2),w=c.clientWidth;if(!w)return;const s=w/50;c.style.height=s*28+'px';c.width=w*k;c.height=s*28*k;const g=c.getContext('2d');g.scale(k,k);
+ YARN.forEach((q,i)=>{const x=(i%50+.5)*s,y=((i/50|0)+.5)*s,R=s*.43;g.fillStyle=q;g.beginPath();g.arc(x,y,R,0,TAU);g.fill();g.fillStyle='#ffffff30';g.beginPath();g.arc(x-R*.25,y-R*.3,R*.45,0,TAU);g.fill()});
+ const i=YARN.indexOf(S.c[S.k]);if(i>=0){const x=(i%50+.5)*s,y=((i/50|0)+.5)*s;g.fillStyle='#fff';g.beginPath();g.arc(x,y,s*.95,0,TAU);g.fill();g.fillStyle=S.c[S.k];g.beginPath();g.arc(x,y,s*.72,0,TAU);g.fill();g.strokeStyle='#231813';g.lineWidth=1.5;g.beginPath();g.arc(x,y,s*.95,0,TAU);g.stroke()}
+ c.setAttribute('aria-valuenow',Math.max(1,i+1));c.setAttribute('aria-valuetext',S.c[S.k]+', '+L[lang].P[S.k])}
+const num=n=>+n.toFixed(1),area=()=>(S.w*S.l/1e4).toFixed(2);
+let rq=0;
+function rug(){rq=0;const b=document.querySelector('.box'),r=Math.min((b.clientWidth-8)/S.w,(b.clientHeight-8)/S.l),w=S.w*r,h=S.l*r,k=Math.min(devicePixelRatio,2),c=$('rug');weave(c,w*k,h*k,S.d,S.c,S.f,2*k);c.style.width=w+'px';c.style.height=h+'px'}
+const press=(id,arr,on)=>$(id).innerHTML=arr.map((t,i)=>`<button type="button" class="pick" data-i="${i}" aria-pressed="${on(i)}">${t}</button>`).join('');
+function text(){const n=S.nm.trim(),t=S.nt.trim(),q=L[lang],z=`${num(S.w)} × ${num(S.l)}`;
+ if(lang=='ar')return`مرحبًا اليت للسجاد${n?'، معكم '+n:''}. أودّ طلب سجادة مصنوعة يدويًا.\nالمقاس: ${iso(z)} سم\nالخامة: ${q.F[S.f]}\nالتصميم: ${q.D[S.d]}\nالألوان: ${q.P.map((p,i)=>p+' '+iso(S.c[i])).join('، ')}${t?'\nملاحظات: '+t:''}`;
+ return`Hello Elite Carpets${n?', this is '+n:''}. I would like to commission a handmade carpet.\nSize: ${z} cm\nFibre: ${q.F[S.f]}\nDesign: ${q.D[S.d]}\nColours: ${q.P.map((p,i)=>p.toLowerCase()+' '+S.c[i]).join(', ')}${t?'\nNotes: '+t:''}`}
+function ui(all){
+ if(all){press('sizes',SIZES.map((s,i)=>`${L[lang].Z[i]} ${iso(s[1]+' × '+s[2])}`),i=>SIZES[i][1]==S.w&&SIZES[i][2]==S.l);press('fibre',L[lang].F,i=>i==S.f);press('slots',L[lang].P.map((p,i)=>`<span class="yarn"><i style="background:${S.c[i]}"></i>${p}</span>`),i=>i==S.k);
+  document.querySelectorAll('#des .pick').forEach((b,i)=>{b.setAttribute('aria-pressed',NAMES[i]==S.d);b.lastChild.textContent=L[lang].D[NAMES[i]];weave(b.firstChild,120,168,NAMES[i],S.c,0,0)});wall();if(!rq)rq=requestAnimationFrame(rug)}
+ $('cap').textContent=tr(`${num(S.w)} × ${num(S.l)} cm, ${area()} m², ${L.en.F[S.f]}`,`${iso(num(S.w)+' × '+num(S.l))} سم، ${area()} م²، ${L.ar.F[S.f]}`);$('sum').textContent=text();$('em').href=`mailto:${EMAIL}?subject=${encodeURIComponent(tr('Carpet enquiry','طلب سجادة'))}&body=${encodeURIComponent(text().replace(/\n/g,'\r\n'))}`;if(WHATSAPP){$('wa').hidden=false;$('wa').href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text())}`}
+ window.claude?.hot?.snapshot?.(()=>({S}))}
+const NAMES=Object.keys(DRAW);
+$('des').innerHTML=NAMES.map((n,i)=>`<button type="button" class="pick" data-i="${i}"><canvas></canvas><span>${n}</span></button>`).join('');
+const on=(id,f)=>$(id).addEventListener('click',e=>{const b=e.target.closest('.pick');if(!b)return;const i=+b.dataset.i;f(i);ui(1);$(id).querySelector(`[data-i="${i}"]`).focus({preventScroll:true})});
+on('des',i=>S.d=NAMES[i]);on('fibre',i=>S.f=i);on('slots',i=>S.k=i);on('sizes',i=>{[,S.w,S.l]=SIZES[i];$('w').value=S.w;$('l').value=S.l});
+for(const k of['w','l']){$(k).oninput=e=>{const v=+e.target.value;if(v>=40&&v<=1500){S[k]=v;ui(1)}};$(k).onchange=e=>{S[k]=Math.min(1500,Math.max(40,+e.target.value||S[k]));e.target.value=S[k];ui(1)}}
+const take=e=>{const b=$('wall').getBoundingClientRect(),x=Math.min(49,Math.max(0,(e.clientX-b.left)/b.width*50|0)),y=Math.min(27,Math.max(0,(e.clientY-b.top)/b.height*28|0)),q=YARN[y*50+x];if(q!=S.c[S.k]){S.c[S.k]=q;ui(1)}};
+$('wall').addEventListener('pointerdown',e=>{if(e.pointerType=='mouse')$('wall').setPointerCapture(e.pointerId);take(e)});$('wall').addEventListener('pointermove',e=>{if(e.buttons)take(e)});
+$('wall').addEventListener('keydown',e=>{const m={ArrowLeft:-1,ArrowRight:1,ArrowUp:-50,ArrowDown:50}[e.key];if(!m)return;e.preventDefault();const i=YARN.indexOf(S.c[S.k]),n=i<0?0:i+m;if(YARN[n]){S.c[S.k]=YARN[n];ui(1)}});
+for(const k of['nm','nt'])$(k).oninput=e=>{S[k]=e.target.value;ui()};
+$('ask').onsubmit=async e=>{e.preventDefault();try{await navigator.clipboard.writeText(text());$('msg').textContent=tr('Copied. Paste it into a message to us.','تم النسخ. الصقه في رسالة إلينا.')}catch(_){getSelection().selectAllChildren($('sum'));$('msg').textContent=tr('Your enquiry is selected. Copy it from here.','تم تحديد نص الطلب. انسخه من هنا.')}};
+speak();$('lang').onclick=()=>{lang=tr('ar','en');try{localStorage.setItem('lang',lang)}catch(e){}speak();ui(1)};
+const start=d=>{if(d?.S)S={...S,...d.S};for(const k of['w','l','nm','nt'])$(k).value=S[k];ui(1)};
+const hot=window.claude?.hot;hot?.ready?hot.ready(start):start(hot?.data);
+let lw=0;const ro2=new ResizeObserver(()=>{if(innerWidth!=lw){lw=innerWidth;wall();rug()}});ro2.observe(document.body);
+}
+</script>
+</body>
+</html>
